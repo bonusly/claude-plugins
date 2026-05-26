@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "reporting": {
+      "transport": "http",
+      "url": "https://bonus.ly/mcp"
+    }
+  }
+}

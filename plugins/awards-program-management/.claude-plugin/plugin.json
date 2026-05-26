@@ -1,0 +1,7 @@
+{
+  "name": "awards-program-management",
+  "description": "Tools for managing the awards program, including listing, creating, updating, and deleting awards.",
+  "dependencies": [
+    "general-organization"
+  ]
+}

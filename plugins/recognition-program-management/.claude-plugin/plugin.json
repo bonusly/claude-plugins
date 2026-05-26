@@ -1,0 +1,7 @@
+{
+  "name": "recognition-program-management",
+  "description": "Tools for giving awards and managing the recognition program, give balances, and redemptions.",
+  "dependencies": [
+    "general-organization"
+  ]
+}

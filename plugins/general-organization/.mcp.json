@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "general-organization": {
+      "transport": "http",
+      "url": "https://bonus.ly/mcp"
+    }
+  }
+}

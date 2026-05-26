@@ -1,0 +1,29 @@
+{
+  "name": "bonusly",
+  "owner": {
+    "name": "Bonusly",
+    "email": "support@bonus.ly"
+  },
+  "plugins": [
+    {
+      "name": "awards-program-management",
+      "source": "./plugins/awards-program-management",
+      "description": "Tools for managing the awards program, including listing, creating, updating, and deleting awards."
+    },
+    {
+      "name": "general-organization",
+      "source": "./plugins/general-organization",
+      "description": "Tools for navigating the organization like getting departments, locations, users, managers, etc."
+    },
+    {
+      "name": "recognition-program-management",
+      "source": "./plugins/recognition-program-management",
+      "description": "Tools for giving awards and managing the recognition program, give balances, and redemptions."
+    },
+    {
+      "name": "reporting",
+      "source": "./plugins/reporting",
+      "description": "Tools for retrieving reports, including rewards totals, detailed redemptions, company-wide participation, and last recognition date."
+    }
+  ]
+}

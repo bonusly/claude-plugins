@@ -1,0 +1,20 @@
+{
+  "mcpServers": {
+    "awards-program-management": {
+      "transport": "http",
+      "url": "https://bonus.ly/mcp"
+    },
+    "general-organization": {
+      "transport": "http",
+      "url": "https://bonus.ly/mcp"
+    },
+    "recognition-program-management": {
+      "transport": "http",
+      "url": "https://bonus.ly/mcp"
+    },
+    "reporting": {
+      "transport": "http",
+      "url": "https://bonus.ly/mcp"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "awards-program-management": {
+      "transport": "http",
+      "url": "https://bonus.ly/mcp"
+    }
+  }
+}

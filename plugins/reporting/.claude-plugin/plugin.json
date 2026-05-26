@@ -1,0 +1,7 @@
+{
+  "name": "reporting",
+  "description": "Tools for retrieving reports, including rewards totals, detailed redemptions, company-wide participation, and last recognition date.",
+  "dependencies": [
+    "general-organization"
+  ]
+}
